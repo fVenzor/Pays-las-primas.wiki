@@ -1,6 +1,6 @@
 ##  Como trabajar una issue
 ### Una vez tenga asignada una historia
-## Conectarse a GitHub
+###  Conectarse a GitHub
 ### Hacer un pull para obtener las actualizaciones.
 ### Crear una branch para la tarea con el numero o nombre del requerimiento.
 ### Trabajar en el desarrollo de la tarea
